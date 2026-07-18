@@ -292,8 +292,3 @@ You'll discover:
 
 ---
 
-## Commit Message
-
-```bash
-docs(getting-started): rewrite lesson on why learning Linux with textbook structure
-```
